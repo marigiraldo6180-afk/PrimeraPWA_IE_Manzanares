@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Poke-Clima PWA</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+  <meta name="theme-color" content="#ef5350">
+
+</head>
+<body>
+  <div class="container">
+    <div id="offline-badge" class="offline-badge">Modo sin conexión activo</div>
+    <h1>Explorador PokeAPI</h1>
+    <p>Consumiendo datos en tiempo real mediante programación asíncrona.</p>
+    
+    <button id="fetch-btn">Cargar Pokémon Aleatorio</button>
+    <div id="loading">Consultando base de datos remota...</div>
+    <div id="error-msg"></div>
+
+    <div id="poke-card" class="card">
+      <h2 id="poke-name">Nombre</h2>
+      <img id="poke-img" src="" alt="pokemon">
+      <p>ID: <span id="poke-id"></span> | Peso: <span id="poke-weight"></span></p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
